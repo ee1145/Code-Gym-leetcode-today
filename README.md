@@ -48,6 +48,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0621-task-scheduler](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0621-task-scheduler/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0628-maximum-product-of-three-numbers/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0692-top-k-frequent-words/) | Medium |
+| [0695-max-area-of-island](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0695-max-area-of-island/) | Medium |
 | [0704-binary-search](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0704-binary-search/) | Easy |
 | [0739-daily-temperatures](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0739-daily-temperatures/) | Medium |
 | [0853-car-fleet](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0853-car-fleet/) | Medium |
@@ -222,6 +223,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0130-surrounded-regions](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0200-number-of-islands/) | Medium |
 | [0286-walls-and-gates](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0286-walls-and-gates/) | Medium |
+| [0695-max-area-of-island](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0695-max-area-of-island/) | Medium |
 | [0994-rotting-oranges](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0994-rotting-oranges/) | Medium |
 | [1914-cyclically-rotating-a-grid](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1914-cyclically-rotating-a-grid/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2812-find-the-safest-path-in-a-grid/) | Medium |
@@ -312,6 +314,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0332-reconstruct-itinerary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0332-reconstruct-itinerary/) | Hard |
 | [0543-diameter-of-binary-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0572-subtree-of-another-tree/) | Easy |
+| [0695-max-area-of-island](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0695-max-area-of-island/) | Medium |
 | [1306-jump-game-iii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1306-jump-game-iii/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2685-count-the-number-of-complete-components/) | Medium |
@@ -331,6 +334,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0261-graph-valid-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0261-graph-valid-tree/) | Medium |
 | [0286-walls-and-gates](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0286-walls-and-gates/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0297-serialize-and-deserialize-binary-tree/) | Hard |
+| [0695-max-area-of-island](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0695-max-area-of-island/) | Medium |
 | [0994-rotting-oranges](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0994-rotting-oranges/) | Medium |
 | [1306-jump-game-iii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1306-jump-game-iii/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -354,6 +358,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0130-surrounded-regions](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0200-number-of-islands/) | Medium |
 | [0261-graph-valid-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0261-graph-valid-tree/) | Medium |
+| [0695-max-area-of-island](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0695-max-area-of-island/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2685-count-the-number-of-complete-components/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2812-find-the-safest-path-in-a-grid/) | Medium |
 ## Data Stream
