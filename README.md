@@ -59,6 +59,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [1064-fixed-point](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/1064-fixed-point/) | Easy |
 | [1306-jump-game-iii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1306-jump-game-iii/) | Medium |
 | [1340-jump-game-v](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/1340-jump-game-v/) | Hard |
+| [1584-min-cost-to-connect-all-points](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1584-min-cost-to-connect-all-points/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1840-maximum-building-height](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/1840-maximum-building-height/) | Hard |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
@@ -362,6 +363,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0200-number-of-islands](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0200-number-of-islands/) | Medium |
 | [0261-graph-valid-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0261-graph-valid-tree/) | Medium |
 | [0695-max-area-of-island](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0695-max-area-of-island/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1584-min-cost-to-connect-all-points/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2685-count-the-number-of-complete-components/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2812-find-the-safest-path-in-a-grid/) | Medium |
 ## Data Stream
@@ -437,6 +439,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0210-course-schedule-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0210-course-schedule-ii/) | Medium |
 | [0261-graph-valid-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0261-graph-valid-tree/) | Medium |
 | [0332-reconstruct-itinerary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0332-reconstruct-itinerary/) | Hard |
+| [1584-min-cost-to-connect-all-points](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1584-min-cost-to-connect-all-points/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2685-count-the-number-of-complete-components/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -560,4 +563,20 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0127-word-ladder](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0127-word-ladder/) | Hard |
+## Minimum Spanning Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1584-min-cost-to-connect-all-points/) | Medium |
+## Prim's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1584-min-cost-to-connect-all-points/) | Medium |
+## Kruskal's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1584-min-cost-to-connect-all-points/) | Medium |
+## Borůvka's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1584-min-cost-to-connect-all-points/) | Medium |
 <!---LeetCode Topics End-->
