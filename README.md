@@ -258,6 +258,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0621-task-scheduler](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0621-task-scheduler/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0692-top-k-frequent-words/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0743-network-delay-time](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0743-network-delay-time/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/1046-last-stone-weight/) | Easy |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2812-find-the-safest-path-in-a-grid/) | Medium |
@@ -318,6 +319,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0543-diameter-of-binary-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0572-subtree-of-another-tree/) | Easy |
 | [0695-max-area-of-island](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0695-max-area-of-island/) | Medium |
+| [0743-network-delay-time](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0743-network-delay-time/) | Medium |
 | [1306-jump-game-iii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1306-jump-game-iii/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2685-count-the-number-of-complete-components/) | Medium |
@@ -339,6 +341,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0286-walls-and-gates](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0286-walls-and-gates/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0695-max-area-of-island](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0695-max-area-of-island/) | Medium |
+| [0743-network-delay-time](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0743-network-delay-time/) | Medium |
 | [0994-rotting-oranges](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0994-rotting-oranges/) | Medium |
 | [1306-jump-game-iii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1306-jump-game-iii/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -439,6 +442,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0210-course-schedule-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0210-course-schedule-ii/) | Medium |
 | [0261-graph-valid-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0261-graph-valid-tree/) | Medium |
 | [0332-reconstruct-itinerary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0332-reconstruct-itinerary/) | Hard |
+| [0743-network-delay-time](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0743-network-delay-time/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1584-min-cost-to-connect-all-points/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2685-count-the-number-of-complete-components/) | Medium |
 ## Bit Manipulation
@@ -579,4 +583,12 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1584-min-cost-to-connect-all-points/) | Medium |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0743-network-delay-time/) | Medium |
+## Dijkstra's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0743-network-delay-time/) | Medium |
 <!---LeetCode Topics End-->
