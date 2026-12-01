@@ -40,6 +40,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0215-kth-largest-element-in-an-array](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0238-product-of-array-except-self/) | Medium |
+| [0269-alien-dictionary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0269-alien-dictionary/) | Hard |
 | [0271-encode-and-decode-strings](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0271-encode-and-decode-strings/) | Medium |
 | [0286-walls-and-gates](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0286-walls-and-gates/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0287-find-the-duplicate-number/) | Medium |
@@ -153,6 +154,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0208-implement-trie-prefix-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0242-valid-anagram](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0242-valid-anagram/) | Easy |
+| [0269-alien-dictionary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0269-alien-dictionary/) | Hard |
 | [0271-encode-and-decode-strings](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0271-encode-and-decode-strings/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0332-reconstruct-itinerary/) | Hard |
@@ -314,6 +316,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0261-graph-valid-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0261-graph-valid-tree/) | Medium |
+| [0269-alien-dictionary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0269-alien-dictionary/) | Hard |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0332-reconstruct-itinerary/) | Hard |
 | [0543-diameter-of-binary-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0543-diameter-of-binary-tree/) | Easy |
@@ -338,6 +341,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0210-course-schedule-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0226-invert-binary-tree/) | Easy |
 | [0261-graph-valid-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0261-graph-valid-tree/) | Medium |
+| [0269-alien-dictionary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0269-alien-dictionary/) | Hard |
 | [0286-walls-and-gates](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0286-walls-and-gates/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0695-max-area-of-island](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0695-max-area-of-island/) | Medium |
@@ -441,6 +445,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0207-course-schedule](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0210-course-schedule-ii/) | Medium |
 | [0261-graph-valid-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0261-graph-valid-tree/) | Medium |
+| [0269-alien-dictionary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0269-alien-dictionary/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0332-reconstruct-itinerary/) | Hard |
 | [0743-network-delay-time](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0743-network-delay-time/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1584-min-cost-to-connect-all-points/) | Medium |
@@ -547,10 +552,12 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0210-course-schedule-ii/) | Medium |
+| [0269-alien-dictionary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0269-alien-dictionary/) | Hard |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0207-course-schedule/) | Medium |
+| [0269-alien-dictionary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0269-alien-dictionary/) | Hard |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
 | ------- | ------- |
