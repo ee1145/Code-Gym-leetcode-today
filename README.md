@@ -18,6 +18,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0049-group-anagrams](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0049-group-anagrams/) | Medium |
 | [0051-n-queens](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0051-n-queens/) | Hard |
 | [0054-spiral-matrix](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0054-spiral-matrix/) | Medium |
+| [0056-merge-intervals](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0057-insert-interval/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0059-spiral-matrix-ii/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0073-set-matrix-zeroes/) | Medium |
@@ -112,6 +113,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | ------- | ------- |
 | [0015-3sum](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0049-group-anagrams/) | Medium |
+| [0056-merge-intervals](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0056-merge-intervals/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0242-valid-anagram/) | Easy |
@@ -611,4 +613,8 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0743-network-delay-time/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0778-swim-in-rising-water/) | Hard |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0056-merge-intervals](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0056-merge-intervals/) | Medium |
 <!---LeetCode Topics End-->
