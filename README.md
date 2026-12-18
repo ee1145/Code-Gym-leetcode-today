@@ -17,6 +17,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0048-rotate-image](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0048-rotate-image/) | Medium |
 | [0049-group-anagrams](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0049-group-anagrams/) | Medium |
 | [0051-n-queens](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0051-n-queens/) | Hard |
+| [0053-maximum-subarray](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0054-spiral-matrix/) | Medium |
 | [0056-merge-intervals](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0057-insert-interval/) | Medium |
@@ -212,6 +213,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0022-generate-parentheses/) | Medium |
+| [0053-maximum-subarray](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0131-palindrome-partitioning/) | Medium |
@@ -251,6 +253,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0004-median-of-two-sorted-arrays/) | Hard |
 | [0023-merge-k-sorted-lists](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0023-merge-k-sorted-lists/) | Hard |
+| [0053-maximum-subarray](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0053-maximum-subarray/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0347-top-k-frequent-elements/) | Medium |
