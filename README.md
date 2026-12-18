@@ -42,6 +42,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0215-kth-largest-element-in-an-array](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0238-product-of-array-except-self/) | Medium |
+| [0252-meeting-rooms](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0252-meeting-rooms/) | Easy |
 | [0269-alien-dictionary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0269-alien-dictionary/) | Hard |
 | [0271-encode-and-decode-strings](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0271-encode-and-decode-strings/) | Medium |
 | [0286-walls-and-gates](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0286-walls-and-gates/) | Medium |
@@ -118,6 +119,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0215-kth-largest-element-in-an-array](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0242-valid-anagram/) | Easy |
+| [0252-meeting-rooms](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0252-meeting-rooms/) | Easy |
 | [0295-find-median-from-data-stream](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0295-find-median-from-data-stream/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0332-reconstruct-itinerary/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0347-top-k-frequent-elements/) | Medium |
@@ -620,4 +622,5 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0056-merge-intervals/) | Medium |
+| [0252-meeting-rooms](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0252-meeting-rooms/) | Easy |
 <!---LeetCode Topics End-->
