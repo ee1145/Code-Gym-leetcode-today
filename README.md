@@ -58,6 +58,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0704-binary-search](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0704-binary-search/) | Easy |
 | [0739-daily-temperatures](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0739-daily-temperatures/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0778-swim-in-rising-water/) | Hard |
+| [0846-hand-of-straights](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0846-hand-of-straights/) | Medium |
 | [0853-car-fleet](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0853-car-fleet/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0875-koko-eating-bananas/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0973-k-closest-points-to-origin/) | Medium |
@@ -105,6 +106,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0567-permutation-in-string](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0567-permutation-in-string/) | Medium |
 | [0621-task-scheduler](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0621-task-scheduler/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0692-top-k-frequent-words/) | Medium |
+| [0846-hand-of-straights](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0846-hand-of-straights/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0981-time-based-key-value-store/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/1189-maximum-number-of-balloons/) | Easy |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1358-number-of-substrings-containing-all-three-characters/) | Medium |
@@ -127,6 +129,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0621-task-scheduler](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0621-task-scheduler/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0628-maximum-product-of-three-numbers/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0692-top-k-frequent-words/) | Medium |
+| [0846-hand-of-straights](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0846-hand-of-straights/) | Medium |
 | [0853-car-fleet](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0853-car-fleet/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0973-k-closest-points-to-origin/) | Medium |
 | [1340-jump-game-v](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/1340-jump-game-v/) | Hard |
@@ -422,6 +425,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | ------- | ------- |
 | [0055-jump-game](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0055-jump-game/) | Medium |
 | [0621-task-scheduler](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0621-task-scheduler/) | Medium |
+| [0846-hand-of-straights](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0846-hand-of-straights/) | Medium |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [2029-stone-game-ix](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2029-stone-game-ix/) | Medium |
 | [3691-maximum-total-subarray-value-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/3691-maximum-total-subarray-value-ii/) | Hard |
