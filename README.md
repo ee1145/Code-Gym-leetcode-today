@@ -219,6 +219,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0131-palindrome-partitioning/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1340-jump-game-v](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/1340-jump-game-v/) | Hard |
 | [1871-jump-game-vii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1871-jump-game-vii/) | Medium |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2770-maximum-number-of-jumps-to-reach-the-last-index/) | Medium |
@@ -274,6 +275,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0703-kth-largest-element-in-a-stream](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0743-network-delay-time](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0743-network-delay-time/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0778-swim-in-rising-water/) | Hard |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/1046-last-stone-weight/) | Easy |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2812-find-the-safest-path-in-a-grid/) | Medium |
@@ -338,6 +340,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0695-max-area-of-island](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0695-max-area-of-island/) | Medium |
 | [0743-network-delay-time](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0743-network-delay-time/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0778-swim-in-rising-water/) | Hard |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1306-jump-game-iii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1306-jump-game-iii/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2685-count-the-number-of-complete-components/) | Medium |
@@ -363,6 +366,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0695-max-area-of-island](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0695-max-area-of-island/) | Medium |
 | [0743-network-delay-time](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0743-network-delay-time/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0778-swim-in-rising-water/) | Hard |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0994-rotting-oranges](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0994-rotting-oranges/) | Medium |
 | [1306-jump-game-iii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1306-jump-game-iii/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -466,6 +470,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0269-alien-dictionary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0269-alien-dictionary/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0332-reconstruct-itinerary/) | Hard |
 | [0743-network-delay-time](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0743-network-delay-time/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1584-min-cost-to-connect-all-points/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2685-count-the-number-of-complete-components/) | Medium |
 ## Bit Manipulation
@@ -613,6 +618,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0743-network-delay-time/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0787-cheapest-flights-within-k-stops/) | Medium |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
