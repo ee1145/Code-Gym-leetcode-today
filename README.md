@@ -19,6 +19,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0051-n-queens](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0054-spiral-matrix/) | Medium |
+| [0055-jump-game](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0055-jump-game/) | Medium |
 | [0056-merge-intervals](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0057-insert-interval/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0059-spiral-matrix-ii/) | Medium |
@@ -216,6 +217,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0022-generate-parentheses/) | Medium |
 | [0053-maximum-subarray](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0053-maximum-subarray/) | Medium |
+| [0055-jump-game](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0055-jump-game/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0131-palindrome-partitioning/) | Medium |
@@ -418,6 +420,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0055-jump-game](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0055-jump-game/) | Medium |
 | [0621-task-scheduler](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0621-task-scheduler/) | Medium |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [2029-stone-game-ix](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2029-stone-game-ix/) | Medium |
