@@ -13,6 +13,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0036-valid-sudoku](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0036-valid-sudoku/) | Medium |
 | [0039-combination-sum](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0040-combination-sum-ii/) | Medium |
+| [0045-jump-game-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0046-permutations/) | Medium |
 | [0048-rotate-image](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0048-rotate-image/) | Medium |
 | [0049-group-anagrams](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0049-group-anagrams/) | Medium |
@@ -219,6 +220,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0022-generate-parentheses/) | Medium |
+| [0045-jump-game-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0045-jump-game-ii/) | Medium |
 | [0053-maximum-subarray](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0055-jump-game/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -423,6 +425,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0055-jump-game/) | Medium |
 | [0621-task-scheduler](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0621-task-scheduler/) | Medium |
 | [0846-hand-of-straights](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0846-hand-of-straights/) | Medium |
