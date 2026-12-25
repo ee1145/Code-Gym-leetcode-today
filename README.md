@@ -73,6 +73,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1840-maximum-building-height](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/1840-maximum-building-height/) | Hard |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
+| [1851-minimum-interval-to-include-each-query](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/1851-minimum-interval-to-include-each-query/) | Hard |
 | [1914-cyclically-rotating-a-grid](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1914-cyclically-rotating-a-grid/) | Medium |
 | [2029-stone-game-ix](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2029-stone-game-ix/) | Medium |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2452-words-within-two-edits-of-dictionary/) | Medium |
@@ -138,6 +139,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [1340-jump-game-v](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/1340-jump-game-v/) | Hard |
 | [1840-maximum-building-height](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/1840-maximum-building-height/) | Hard |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
+| [1851-minimum-interval-to-include-each-query](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/1851-minimum-interval-to-include-each-query/) | Hard |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/3464-maximize-the-distance-between-points-on-a-square/) | Hard |
 ## Math
 | Problem Name | Difficulty |
@@ -207,6 +209,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0875-koko-eating-bananas](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0875-koko-eating-bananas/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0981-time-based-key-value-store/) | Medium |
 | [1064-fixed-point](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/1064-fixed-point/) | Easy |
+| [1851-minimum-interval-to-include-each-query](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/1851-minimum-interval-to-include-each-query/) | Hard |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/3464-maximize-the-distance-between-points-on-a-square/) | Hard |
 ## Geometry
@@ -288,6 +291,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0787-cheapest-flights-within-k-stops](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/1046-last-stone-weight/) | Easy |
+| [1851-minimum-interval-to-include-each-query](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/1851-minimum-interval-to-include-each-query/) | Hard |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3691-maximum-total-subarray-value-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/3691-maximum-total-subarray-value-ii/) | Hard |
 ## Bucket Sort
@@ -645,4 +649,8 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0056-merge-intervals/) | Medium |
 | [0252-meeting-rooms](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0252-meeting-rooms/) | Easy |
+## Sweep Line
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1851-minimum-interval-to-include-each-query](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/1851-minimum-interval-to-include-each-query/) | Hard |
 <!---LeetCode Topics End-->
