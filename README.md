@@ -35,6 +35,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0128-longest-consecutive-sequence/) | Medium |
 | [0130-surrounded-regions](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0130-surrounded-regions/) | Medium |
+| [0134-gas-station](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0134-gas-station/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
@@ -430,6 +431,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | ------- | ------- |
 | [0045-jump-game-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0055-jump-game/) | Medium |
+| [0134-gas-station](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0134-gas-station/) | Medium |
 | [0621-task-scheduler](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0621-task-scheduler/) | Medium |
 | [0763-partition-labels](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0763-partition-labels/) | Medium |
 | [0846-hand-of-straights](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0846-hand-of-straights/) | Medium |
