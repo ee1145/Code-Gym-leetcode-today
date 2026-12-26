@@ -74,6 +74,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [1840-maximum-building-height](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/1840-maximum-building-height/) | Hard |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [1851-minimum-interval-to-include-each-query](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/1851-minimum-interval-to-include-each-query/) | Hard |
+| [1899-merge-triplets-to-form-target-triplet](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1899-merge-triplets-to-form-target-triplet/) | Medium |
 | [1914-cyclically-rotating-a-grid](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1914-cyclically-rotating-a-grid/) | Medium |
 | [2029-stone-game-ix](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2029-stone-game-ix/) | Medium |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2452-words-within-two-edits-of-dictionary/) | Medium |
@@ -442,6 +443,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0763-partition-labels](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0763-partition-labels/) | Medium |
 | [0846-hand-of-straights](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0846-hand-of-straights/) | Medium |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
+| [1899-merge-triplets-to-form-target-triplet](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1899-merge-triplets-to-form-target-triplet/) | Medium |
 | [2029-stone-game-ix](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/2029-stone-game-ix/) | Medium |
 | [3691-maximum-total-subarray-value-ii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/3691-maximum-total-subarray-value-ii/) | Hard |
 ## Segment Tree
