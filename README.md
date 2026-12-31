@@ -152,6 +152,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0007-reverse-integer](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0007-reverse-integer/) | Medium |
 | [0043-multiply-strings](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0043-multiply-strings/) | Medium |
 | [0048-rotate-image](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0048-rotate-image/) | Medium |
+| [0050-powx-n](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0050-powx-n/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0189-rotate-array](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0202-happy-number/) | Easy |
@@ -493,6 +494,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0002-add-two-numbers/) | Medium |
 | [0025-reverse-nodes-in-k-group](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0025-reverse-nodes-in-k-group/) | Hard |
+| [0050-powx-n](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0050-powx-n/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
