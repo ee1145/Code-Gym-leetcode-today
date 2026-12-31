@@ -185,6 +185,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0332-reconstruct-itinerary](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0332-reconstruct-itinerary/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0567-permutation-in-string/) | Medium |
+| [0678-valid-parenthesis-string](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0678-valid-parenthesis-string/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0692-top-k-frequent-words/) | Medium |
 | [0763-partition-labels](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0763-partition-labels/) | Medium |
 | [0796-rotate-string](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0796-rotate-string/) | Easy |
@@ -241,6 +242,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0131-palindrome-partitioning/) | Medium |
+| [0678-valid-parenthesis-string](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0678-valid-parenthesis-string/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1340-jump-game-v](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/1340-jump-game-v/) | Hard |
 | [1871-jump-game-vii](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1871-jump-game-vii/) | Medium |
@@ -450,6 +452,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0055-jump-game](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0055-jump-game/) | Medium |
 | [0134-gas-station](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0134-gas-station/) | Medium |
 | [0621-task-scheduler](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0621-task-scheduler/) | Medium |
+| [0678-valid-parenthesis-string](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0678-valid-parenthesis-string/) | Medium |
 | [0763-partition-labels](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0763-partition-labels/) | Medium |
 | [0846-hand-of-straights](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0846-hand-of-straights/) | Medium |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
@@ -467,6 +470,7 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | [0084-largest-rectangle-in-histogram](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Hard/0084-largest-rectangle-in-histogram/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0155-min-stack/) | Medium |
+| [0678-valid-parenthesis-string](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0678-valid-parenthesis-string/) | Medium |
 | [0739-daily-temperatures](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0739-daily-temperatures/) | Medium |
 | [0853-car-fleet](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0853-car-fleet/) | Medium |
 ## Monotonic Stack
@@ -674,4 +678,8 @@ A personal code gym for Data Structures, Algorithms, and SQL. Tracking my journe
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0202-happy-number](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Easy/0202-happy-number/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0678-valid-parenthesis-string](https://github.com/ee1145/Code-Gym-leetcode-today/tree/main/Java/Medium/0678-valid-parenthesis-string/) | Medium |
 <!---LeetCode Topics End-->
